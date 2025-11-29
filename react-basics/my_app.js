@@ -1,0 +1,17 @@
+function MyButton() {
+    return (
+        <button>I'm a button</button>
+    );
+}
+
+function MyApp() {
+    return (
+        <div>
+            <h1>Welcome to My App</h1>
+            <MyButton />
+        </div>
+    );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<MyApp />);
